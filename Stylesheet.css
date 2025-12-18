@@ -1,0 +1,181 @@
+#div1
+{
+background:rgba(333,444,666,0.5);
+background-position : center;
+width : 99% ;
+height : 45px;
+border-radius : 10px;
+margin-bottom: 35%;
+}
+
+
+
+#div2
+{
+float : left;
+margin-left : 20px;
+margin-top : 7px;
+
+}
+
+#div3
+{
+float : right ;
+margin-top : 5px;
+margin-right : 25px;
+}
+.navlink
+{
+text-decoration : none;
+margin-right : 0px;
+color: white;
+padding-left: 5px;
+}
+.navlink:hover
+{
+text-decoration : 2px;
+font-size : 25px;
+color : yellow;
+transition :1.5s;
+}
+
+.navimg
+{
+margin-right : 10px;
+width :30px;
+height : 30px;
+border-radius : 30%;
+}
+body {
+
+	background-image : url("2048.JPG");
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+	
+}
+#divoo{
+margin-left:680px;
+background:rgba(621.7, 12, 99.3,0.6);
+position: fixed; 
+top: 200px;
+}
+#divaa{
+width:1320px; 
+background-color:white;
+position: fixed; 
+top: 250px;
+}
+
+#sign{
+	
+	display: inline;
+	border-radius: 25px;
+	background-color: pink; 
+position: 30%;
+}
+
+.navimg:hover
+{
+background-image : url("123.jpg");
+width : 40px;
+height : 40px;
+
+transition :1.2s;
+
+}
+h2
+{
+color : black ;
+font-family: cursive;
+text-align :center;
+box-shadow : 0px 0px 15px 10px red;
+background-color: pink;
+width: 10%;
+height: 5%;
+margin-left: 46%;
+
+
+}
+
+.prodiv
+{
+padding :8px ;
+margin-left: 65px; 
+margin-bottom : 10%;
+float : left ;
+background:rgba(99,119,619,0.85);
+width : 275px;
+height : 380px;
+border-radius : 60%;
+box-shadow : 0px 0px 10px 5px red;
+
+
+}
+.pro_img
+{
+
+/* width : 97%; */
+width : 160px;
+height : 160px;
+align-items: center; 
+border-radius: 60% ;
+margin-left: 55px;
+}
+.pro_img:hover
+{
+ padding : 0px 5px 0px 5px;
+ border-radius: 30px ;
+ 
+ transition : 1.5s;
+}
+h3{
+text-align : center ;
+margin-bottom: 5px;
+
+}
+
+h5
+{
+color : #720010;
+text-align : center ;
+margin-top: 6px;
+}
+p
+{
+font-size : 90%;
+text-align : center; 
+color : black ;
+font-weight: bold;
+}
+p:hover
+{
+font-size : 100%;
+text-align : center; 
+color : #740002 ;
+transition :0.8s;
+}
+
+button
+{
+
+border-radius : 50%; 
+background-color : grey ;
+color: black;
+padding : 5px ;
+width: 60px; 
+height: 60px;
+font-weight: bold;
+font-size: 15px;
+box-shadow : 0px 0px 10px 9px black;
+
+}
+button:hover
+{
+border-radius : 50%; 
+background-color : red ;
+padding : 5px ; 
+transition : 0.2s;
+font-size: 27px;
+color: yellow;
+box-shadow : 0px 0px 10px 3px , black;
+}
